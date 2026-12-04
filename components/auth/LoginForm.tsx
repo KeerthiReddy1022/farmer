@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowRight, IndianRupee, Leaf, Phone, ShieldCheck, Sprout, TrendingUp, User } from "lucide-react";
+import { ArrowRight, IndianRupee, Leaf, Phone, Sprout, TrendingUp, User } from "lucide-react";
 import { toast } from "sonner";
 import { SupabaseSetupBanner } from "@/components/ui/SupabaseSetupBanner";
 
@@ -174,14 +174,6 @@ export function LoginForm({ supabaseConfigured }: { supabaseConfigured: boolean 
                 <ArrowRight className="h-5 w-5" />
               </button>
             </form>
-
-            <div className="flex items-start gap-2.5 rounded-xl bg-slate-50 p-3 text-xs text-slate-600 border border-slate-200">
-              <ShieldCheck className="h-4 w-4 text-emerald-700 shrink-0 mt-0.5" />
-              <span>
-                Your session is protected with a server-signed HTTP-only cookie. Phone-only login is
-                enabled for quick MVP onboarding (OTP verification can be added later).
-              </span>
-            </div>
           </div>
         </div>
       </div>
